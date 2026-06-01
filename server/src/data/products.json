@@ -1,0 +1,32 @@
+[
+  {
+    "id": "personal-loan",
+    "name": "Personal Loan",
+    "interestRate": 12,
+    "maxAmount": 1000000,
+    "minIncome": 30000,
+    "minTenure": 6,
+    "maxTenure": 60,
+    "description": "Flexible personal loan for salaried individuals with competitive interest rates."
+  },
+  {
+    "id": "salary-advance",
+    "name": "Salary Advance",
+    "interestRate": 10,
+    "maxAmount": 200000,
+    "minIncome": 15000,
+    "minTenure": 3,
+    "maxTenure": 24,
+    "description": "Quick short-term loan for salaried professionals, disbursed within 24 hours."
+  },
+  {
+    "id": "sme-loan",
+    "name": "SME Loan",
+    "interestRate": 14,
+    "maxAmount": 2500000,
+    "minIncome": 50000,
+    "minTenure": 12,
+    "maxTenure": 84,
+    "description": "Business expansion loan for small and medium enterprises with flexible repayment."
+  }
+]
